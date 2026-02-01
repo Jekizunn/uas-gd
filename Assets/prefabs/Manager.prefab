@@ -1,0 +1,134 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1054756575863363346
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4289044632646117379}
+  - component: {fileID: 7918075596587368996}
+  - component: {fileID: 3543953427537701387}
+  - component: {fileID: 7227620531770507931}
+  - component: {fileID: 4277324499842778986}
+  - component: {fileID: 7179962329630329799}
+  m_Layer: 0
+  m_Name: Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4289044632646117379
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1054756575863363346}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1.35, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7918075596587368996
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1054756575863363346}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 309327a354e104f4093d715972f318cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  fuelDisplay: {fileID: 0}
+  fuseDisplay: {fileID: 0}
+  generatorIcon: {fileID: 0}
+  fuelSprites:
+  - {fileID: 21300000, guid: 6ee435d667fb1d543aa5821c3c2e5348, type: 3}
+  - {fileID: 21300000, guid: c699717e0645a10428d3d18185e9a30f, type: 3}
+  - {fileID: 21300000, guid: 323430167f256b048a15fe47b9a8fdb1, type: 3}
+  fuseSprites:
+  - {fileID: 21300000, guid: f7ca5505bbf3e834ea5c369be5ae39d6, type: 3}
+  - {fileID: 21300000, guid: 73ac7a7b583a0cd4a8d35bb429b22319, type: 3}
+  - {fileID: 21300000, guid: f7513483dd2c4604da71ffbd28089d94, type: 3}
+  generatorOffSprite: {fileID: 0}
+  generatorOnSprite: {fileID: 0}
+--- !u!114 &3543953427537701387
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1054756575863363346}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20426ee6d8da54e42b9e8642caf136a3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Gamemanager
+  maxFuel: 1
+  maxFuse: 2
+  currentFuel: 0
+  currentFuse: 0
+--- !u!114 &7227620531770507931
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1054756575863363346}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c13580e9e4372f647be7bb5904b0f832, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PauseMenu
+  pauseMenuUI: {fileID: 0}
+--- !u!114 &4277324499842778986
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1054756575863363346}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23fcfc73427b77c46ab12c34ef44e1d4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  playerTransform: {fileID: 0}
+  playerIconRect: {fileID: 0}
+  mapBackgroundRect: {fileID: 0}
+  enemyIconPrefab: {fileID: 5948017717919320974, guid: 3293244fb6ed95c4b86f75f86f1df095, type: 3}
+  worldMinBounds: {x: -100, y: -100}
+  worldMaxBounds: {x: 100, y: 100}
+  showDuration: 2
+  hideDuration: 5
+--- !u!114 &7179962329630329799
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1054756575863363346}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2d7f95b71f8f7b4b93538fed77d7483, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  tutorialPanel: {fileID: 0}
+  tutorialImage: {fileID: 0}
+  tutorialText: {fileID: 0}
+  pageIndicator: {fileID: 0}
+  guideImages:
+  - {fileID: 21300000, guid: 8c84593f16d322c4aa38f079e816a8ef, type: 3}
+  - {fileID: 21300000, guid: a72eafca4a286fc428df5f5baba27f56, type: 3}
+  - {fileID: 21300000, guid: ee3ce13eb80048c4c998e8683e3a3d74, type: 3}
+  guideTexts: []
+  playerScript: {fileID: 0}
